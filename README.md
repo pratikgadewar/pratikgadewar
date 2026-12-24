@@ -7,8 +7,8 @@
 ![CyberArk](https://img.shields.io/badge/CyberArk-PAM%20v14.2-red)
 ![PowerShell](https://img.shields.io/badge/Automation-PowerShell-5391FE)
 ![Location](https://img.shields.io/badge/Location-Pune%2C%20India-green)
-![Projects](https://img.shields.io/badge/Portfolio-4%20Projects-purple)
-![Tests](https://img.shields.io/badge/Automated%20Tests-18%20Passed-brightgreen)
+![Projects](https://img.shields.io/badge/Portfolio-5%20Projects-purple)
+![Tests](https://img.shields.io/badge/Automated%20Tests-36%20Passed-brightgreen)
 
 ## 👨‍💻 About Me
 
@@ -26,21 +26,26 @@ Specialized in Privileged Access Management, Identity Security, enterprise archi
 | [CyberArk Troubleshooting & RCA Handbook](https://github.com/pratikgadewar/CyberArk-PAM-Troubleshooting-RCA-Handbook) | 7 component runbooks and 4 simulated RCA case studies |
 | [CyberArk REST API & PowerShell Automation](https://github.com/pratikgadewar/CyberArk-PAM-REST-API-PowerShell-Automation) | Local mock REST API, onboarding validation, inventory reporting and verified PowerShell execution |
 | [CyberArk Enterprise Upgrade & Migration](https://github.com/pratikgadewar/CyberArk-PAM-Enterprise-Upgrade-Migration) | Upgrade readiness, migration planning, HA/DR, rollback, UAT and verified offline automation |
+| [CyberArk HA/DR & Business Continuity](https://github.com/pratikgadewar/CyberArk-PAM-HA-DR-Business-Continuity) | Vault recovery planning, replication monitoring, failover, failback, RPO/RTO and verified offline recovery assessment |
 
 ## 📊 Portfolio Overview
 
 | Metric | Count / Status |
 |---|---|
-| Technical Projects | 4 |
+| Technical Projects | 5 |
 | Enterprise PAM Modules | 8 |
 | Troubleshooting Runbooks | 7 |
 | Simulated RCA Case Studies | 4 |
 | Upgrade & Migration Playbooks | 5 |
+| HA/DR & Business Continuity Playbooks | 6 |
 | Upgrade Readiness Gates | 12 |
-| Upgrade & Migration Templates | 6 |
+| DR Recovery Evidence Gates | 10 |
+| Simulated DR Scenarios | 3 |
+| Upgrade & DR Templates | 13 |
 | Mock API Integration Tests | 7 Passed |
 | Upgrade Readiness Automated Tests | 11 Passed |
-| Total Automated Python Tests | 18 Passed |
+| DR Recovery Automated Tests | 18 Passed |
+| Total Automated Python Tests | 36 Passed |
 | Offline PowerShell Runtime Validation | Verified on macOS |
 | Offline Execution Evidence | Published |
 | Live CyberArk Lab Validation | Pending |
@@ -52,6 +57,7 @@ Specialized in Privileged Access Management, Identity Security, enterprise archi
 | CyberArk PAM | Vault, PVWA, CPM, PSM, CP, CCP, EPM |
 | Implementation | Deployment, Configuration, Upgrades, Migrations |
 | High Availability | Vault HA, DR, Replication, Failover, Failback |
+| Business Continuity | Recovery Planning, RPO/RTO Assessment, Service Restoration |
 | Automation | PowerShell, PACLI, REST APIs, Postman |
 | Identity Management | Active Directory, Microsoft Entra ID, Ping Identity |
 | Operations | Troubleshooting, RCA, ServiceNow, Incident Management |
@@ -84,9 +90,19 @@ Specialized in Privileged Access Management, Identity Security, enterprise archi
 - PowerShell readiness wrapper executed successfully.
 - REVIEW_READY scenario: 12 PASS, 0 FAIL, 0 PENDING.
 - HOLD scenario: 9 PASS, 1 FAIL, 2 PENDING.
-- Controlled readiness decision workflow demonstrated.
 
 [View Execution Evidence](https://github.com/pratikgadewar/CyberArk-PAM-Enterprise-Upgrade-Migration/tree/main/docs/evidence)
+
+### HA/DR & Business Continuity
+
+- 18 automated Python tests passed.
+- Three PowerShell recovery assessment scenarios executed successfully.
+- Objectives met: RPO 5 minutes, RTO 35 minutes — REVIEW_READY.
+- Objectives breached: RPO 40 minutes, RTO 80 minutes — HOLD.
+- Incomplete evidence: 2 PASS, 8 PENDING — HOLD.
+- Missing evidence and breached recovery objectives correctly block readiness.
+
+[View Execution Evidence](https://github.com/pratikgadewar/CyberArk-PAM-HA-DR-Business-Continuity/tree/main/docs/evidence)
 
 **Local execution date:** 25 December 2026  
 **Environment:** macOS, Python and PowerShell
@@ -101,6 +117,7 @@ All execution results relate to offline simulations using fictional data, not a 
 | Troubleshooting Handbook | ✅ Runbooks and simulated scenarios documented |
 | REST API Automation | ✅ Mock API and PowerShell execution verified |
 | Enterprise Upgrade & Migration | ✅ Python and PowerShell execution verified |
+| HA/DR & Business Continuity | ✅ Recovery assessment simulations verified |
 | Offline Execution Evidence | ✅ Published |
 | Live CyberArk Lab Validation | 🔜 Planned |
 
@@ -116,7 +133,7 @@ All execution results relate to offline simulations using fictional data, not a 
 
 ## 🔜 Current Focus
 
-- CyberArk Privilege Cloud
+- CyberArk Privilege Cloud and hybrid architecture
 - PAM automation and API integrations
 - Enterprise HA/DR architecture and business continuity
 - Identity governance and access lifecycle
