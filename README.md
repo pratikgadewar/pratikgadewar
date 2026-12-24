@@ -32,14 +32,15 @@ CyberArk PAM and IAM Consultant with 8+ years of experience in enterprise implem
 - Reduced manual operational effort by 30% through automation.
 - Experience in privileged account lifecycle management and disaster recovery.
 
-## Technical Portfolio
+## Featured Technical Projects
 
-- End-to-End CyberArk PAM Enterprise Lab (planned)
-- CyberArk Architecture and Implementation
-- CPM and PSM Troubleshooting
-- PowerShell Automation
-- Vault HA and Disaster Recovery
-- PAM Governance and Audit Controls
+| Project | Technical Focus |
+|---|---|
+| [CyberArk PAM Enterprise Lab](https://github.com/pratikgadewar/CyberArk-PAM-End-to-End-Enterprise-Lab) | Architecture, implementation, HA/DR and governance |
+| [CyberArk Troubleshooting & RCA Handbook](https://github.com/pratikgadewar/CyberArk-PAM-Troubleshooting-RCA-Handbook) | L2/L3 support, diagnostic runbooks, simulated RCA and incident management |
+| [CyberArk REST API & PowerShell Automation](https://github.com/pratikgadewar/CyberArk-PAM-REST-API-PowerShell-Automation) | REST API workflows, account onboarding validation, automation and reporting |
+
+> Independent technical portfolio using reference architectures, simulated scenarios and fictional lab data.
 
 ## Areas of Interest
 
