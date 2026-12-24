@@ -92,6 +92,8 @@ Specialized in Privileged Access Management, Identity Security, enterprise archi
 
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?logo=gmail)](mailto:pratikgadewar16@gmail.com)
 
+📧 Email: [pratikgadewar16@gmail.com](mailto:pratikgadewar16@gmail.com)
+
 ---
 
 > Independent technical portfolio using reference architectures, simulated scenarios and fictional lab data.
