@@ -10,16 +10,11 @@
 
 ## 👨‍💻 About Me
 
-CyberArk PAM and IAM Consultant with 8+ years of experience
-in enterprise implementation, administration, upgrades,
-migrations, disaster recovery and L2/L3 production support.
+CyberArk PAM and IAM Consultant with 8+ years of experience in enterprise implementation, administration, upgrades, migrations, disaster recovery and L2/L3 production support.
 
-Specialized in Privileged Access Management, Identity
-Security, enterprise architecture, privileged account
-lifecycle management and PowerShell automation.
+Specialized in Privileged Access Management, Identity Security, enterprise architecture, privileged account lifecycle management and PowerShell automation.
 
-🌍 Open to international opportunities, remote roles,
-contracts and relocation.
+🌍 Open to international opportunities, remote roles, contracts and relocation.
 
 ## 🚀 Featured Technical Projects
 
@@ -91,7 +86,7 @@ contracts and relocation.
 
 ## 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pratik%20Gadewar-0077B5?logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pratik%20Gadewar-0077B5?logo=linkedin)](https://www.linkedin.com/in/pratik-g-499b0b373/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-pratikgadewar-181717?logo=github)](https://github.com/pratikgadewar)
 
@@ -99,6 +94,5 @@ contracts and relocation.
 
 ---
 
-> Independent technical portfolio using reference
-> architectures, simulated scenarios and fictional lab data.
+> Independent technical portfolio using reference architectures, simulated scenarios and fictional lab data.
 > No confidential customer or employer information is included.
