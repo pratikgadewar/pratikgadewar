@@ -1,16 +1,46 @@
-## Hi there 👋
 
-<!--
-**pratikgadewar/pratikgadewar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Pratik Gadewar 👋
 
-Here are some ideas to get you started:
+## CyberArk PAM Consultant | IAM Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Experience](https://img.shields.io/badge/Experience-8%2B%20Years-blue)
+![CyberArk](https://img.shields.io/badge/CyberArk-PAM%20v14.2-red)
+![PowerShell](https://img.shields.io/badge/Automation-PowerShell-5391FE)
+![Location](https://img.shields.io/badge/Location-Pune%2C%20India-green)
+
+## About Me
+
+CyberArk PAM and IAM Consultant with 8+ years of experience in enterprise implementation, administration, upgrades, migrations, disaster recovery and L2/L3 production support.
+
+## Technical Expertise
+
+| Domain | Skills |
+|---|---|
+| CyberArk PAM | Vault, PVWA, CPM, PSM, CP, CCP, EPM |
+| Implementation | Deployment, Configuration, Upgrades, Migrations |
+| High Availability | Vault HA, DR, Replication, Failover, Failback |
+| Automation | PowerShell, PACLI, REST APIs, Postman |
+| Identity Management | Active Directory, Microsoft Entra ID, Ping Identity |
+| Operations | Troubleshooting, RCA, ServiceNow, Incident Management |
+| Governance | RBAC, Least Privilege, Access Reviews, SOX, GDPR |
+
+## Professional Highlights
+
+- Enterprise CyberArk PAM experience through version 14.2.
+- CyberArk PAS v13.2 implementation experience.
+- Maintained 99.9% platform availability.
+- Reduced manual operational effort by 30% through automation.
+- Experience in privileged account lifecycle management and disaster recovery.
+
+## Technical Portfolio
+
+- End-to-End CyberArk PAM Enterprise Lab (planned)
+- CyberArk Architecture and Implementation
+- CPM and PSM Troubleshooting
+- PowerShell Automation
+- Vault HA and Disaster Recovery
+- PAM Governance and Audit Controls
+
+## Areas of Interest
+
+Privileged Access Management | Identity Security | Cybersecurity | IAM Engineering | Automation
